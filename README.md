@@ -34,6 +34,9 @@ The dataset consists of four related tables: Employees, Departments, Jobs, and C
 - The Jobs table contains job titles and role information.
 - The Countries table stores geographical information used for location-based analysis.
 
+## Data Preview
+![SQL Script](Rita_Diya.sql)
+
 ## Key Findings
 - Employee distribution is uneven across departments, with some departments having significantly higher headcounts.
 - Salary levels vary across departments and job roles, reflecting differences in responsibilities and expertise.
